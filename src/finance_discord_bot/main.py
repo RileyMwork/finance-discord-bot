@@ -24,7 +24,11 @@ async def on_message(message: discord.Message) -> None:
 
     print(f"Received message: {message.content}")
 
-    if "hello" in message.content.lower():
-        await message.channel.send("Hello! I'm finance-bot.")
+    for member in message.mentions:
+        if member.name == "finance-bot":
+            if "hello" in message.content.lower():
+                await message.channel.send(f"Hello! I'm finance-bot.")
+
+    
 
 client.run(os.environ["DISCORD_BOT_TOKEN"])
