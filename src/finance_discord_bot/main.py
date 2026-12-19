@@ -20,4 +20,4 @@ async def on_message(message: discord.Message) -> None:
     if message.content.startswith("$hello"):
         await message.channel.send("Hello!")
 
-client.run('test')
+client.run('')
