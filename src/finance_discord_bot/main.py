@@ -22,7 +22,9 @@ async def on_message(message: discord.Message) -> None:
     if message.author == client.user:
         return
 
-    if message.content.startswith("$hello"):
-        await message.channel.send("Hello!")
+    print(f"Received message: {message.content}")
+
+    if "hello" in message.content.lower():
+        await message.channel.send("Hello! I'm finance-bot.")
 
 client.run(os.environ["DISCORD_BOT_TOKEN"])
