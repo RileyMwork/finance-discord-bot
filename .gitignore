@@ -4,3 +4,8 @@
 .vscode
 
 .env
+
+*.egg-info/
+*.egg-info/*
+*.egg*
+*egg
