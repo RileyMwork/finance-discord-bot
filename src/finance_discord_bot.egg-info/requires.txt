@@ -1,0 +1,12 @@
+requests
+pandas
+python-dotenv
+discord.py>=2.6.0
+
+[dev]
+pytest
+pytest-cov
+mypy
+ruff
+pandas-stubs
+types-requests
